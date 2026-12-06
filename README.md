@@ -1,6 +1,6 @@
 # YOUSAF.AI — Portfolio
 
-A single-page, gold-on-black luxury developer portfolio for Muhammad Yousaf
+A single-page, slate-blue-on-black luxury developer portfolio for Muhammad Yousaf
 (BSCS — AI Specialization). Pure HTML/CSS/JS — no build step, no framework,
 no backend required.
 
@@ -13,17 +13,16 @@ python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
 
-(Opening `index.html` directly by double-click also works, but the video/fonts
+(Opening `index.html` directly by double-click also works, but the fonts
 load more reliably over a local server or once uploaded to real hosting.)
 
 ## What's inside
 
 ```
-index.html            all page content
-css/style.css          gold/black design system
-js/main.js              particles, 3D tilt, nav, contact form
-assets/video/hero-walk.mp4   your hero video (already included)
-assets/video/poster.jpg      fallback poster frame for the video
+index.html                   all page content
+css/style.css                slate blue & matte black design system
+js/main.js                   particles, 3D tilt, nav, contact form
+assets/img/profile.jpg       hero portrait photo
 ```
 
 ## Things to personalize before you publish
@@ -44,10 +43,10 @@ assets/video/poster.jpg      fallback poster frame for the video
 
 ## Notes on the effects
 
-- The gold floating particles and the perspective grid floor are drawn on
+- The slate blue floating particles and the perspective grid floor are drawn on
   a `<canvas>` in `js/main.js` — no external libraries.
 - Skill and project cards tilt in 3D toward your cursor (`data-tilt` +
   `mousemove`), and are automatically disabled on touch devices and for
   people with reduced-motion preferences turned on.
-- The hero video is masked with a radial gradient so its edges fade into
-  the page background instead of showing a visible box.
+- The hero portrait uses `object-fit: cover` inside a framed card with a
+  subtle vignette so it blends cleanly into the matte black background.
