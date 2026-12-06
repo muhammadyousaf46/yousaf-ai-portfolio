@@ -156,7 +156,7 @@
       var subject = encodeURIComponent("Portfolio inquiry from " + name);
       var body = encodeURIComponent(message + "\n\n— " + name + " (" + email + ")");
       var mailLink = document.querySelector('.contact-links a[href^="mailto:"]');
-      var address = mailLink ? mailLink.getAttribute("href").replace("mailto:", "") : "hello@yousaf.ai";
+      var address = mailLink ? mailLink.getAttribute("href").replace("mailto:", "") : "yousafofficial711@gmail.com";
 
       window.location.href = "mailto:" + address + "?subject=" + subject + "&body=" + body;
       note.textContent = "Opening your mail client to complete the dispatch…";
